@@ -1,9 +1,9 @@
 ## Data Carpentry Workshop
 ### UC Berkeley & University of Oregon
 **March 3-4, 2016**
-<br>**Location UC Berkeley:** 2063 Valley Life Sciences Building
-<br>**Location University of Oregon:** 
-<br>**Time:** 8:00am - 4:00pm
+<br>**UC Berkeley Location:** 2063 Valley Life Sciences Building
+<br>**University of Oregon Location:** 
+<br>**Time:** 8:00am - 4:00pm 
 
 This workshop is being taught at UC Berkeley and broadcast to University of Oregon. 
 
