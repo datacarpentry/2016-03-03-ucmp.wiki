@@ -2,7 +2,7 @@
 ### UC Berkeley & University of Oregon
 **March 3-4, 2016**
 <br>**UC Berkeley Location:** 2063 Valley Life Sciences Building
-<br>**University of Oregon Location:** 
+<br>**University of Oregon Location:** Knight Library Studio A
 <br>**Time:** 8:00am - 4:00pm 
 
 This workshop is being taught at UC Berkeley and broadcast to University of Oregon. 
@@ -35,7 +35,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 ### <a name="team"></a>Planning team
 **Organizer:** Erica Clites, University of California Museum of Paleontology and Edward Davis, University of Oregon
 <br>**Instructors:** Tracy Teal, Karthik Ram
-<br>**Helpers:** Garret Christensen, Ryan Peek, Stuart Geiger
+<br>**Helpers:** Garret Christensen, Ryan Peek, Vessela Ensberg, Edward Davis, Brian Westra
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
