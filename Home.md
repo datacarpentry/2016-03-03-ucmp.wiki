@@ -7,7 +7,7 @@
 
 This workshop is being taught at UC Berkeley and broadcast to University of Oregon. 
 
-Etherpad: http://pad.software-carpentry.org/2016-03-ucmp
+Etherpad: http://pad.software-carpentry.org/2016-03-03-ucmp
 
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
